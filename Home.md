@@ -1,0 +1,1 @@
+This is my little script and MFC profile content home on the web. It will only be used for my own personal profile on myfreecams. If you figure out how to consume the content too, more power to you. I won't provide support... unless you pay me.
